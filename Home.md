@@ -1,6 +1,6 @@
 # Resiliencia de microservicios y tolerancia al fallo.
 
-## Axel Daniel Bedoya - Sara Nicol Zuluaga 
+#### Autores: Axel Daniel Bedoya - Sara Nicol Zuluaga 
 
 
 En el ecosistema de microservicios se utiliza la tolerancia a fallos y la resiliencia, pero no son lo mismo. Existe una diferencia, por lo tanto usarlos como un mismo término es incorrecto.  
