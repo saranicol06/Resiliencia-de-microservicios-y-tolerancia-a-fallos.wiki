@@ -97,7 +97,7 @@ El patrón de disyuntor (*Circuit Breaker*) funciona como el interruptor eléctr
 - **Estado abierto**: se bloquean todas las solicitudes y devuelve una respuesta de respaldo.  
 - **Estado semiabierto**: se permite un número limitado de solicitudes.  
 
-![alt](https://github.com/saranicol06/Resiliencia-de-microservicios-y-tolerancia-a-fallos/issues/1#issue-3462956978)
+![.](https://github.com/saranicol06/Resiliencia-de-microservicios-y-tolerancia-a-fallos/issues/1#issue-3462956978)
 
 Mientras todo va bien está en cerrado. Si ve muchos errores o fallos pasa a abierto. Después de un tiempo, si mejora, reabre a semiabierto y de ahí evalúa: si hay fallos vuelve a abierto; si no, pasa a cerrado.  
 
