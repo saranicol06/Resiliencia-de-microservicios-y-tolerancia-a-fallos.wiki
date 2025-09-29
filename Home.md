@@ -97,7 +97,8 @@ El patrón de disyuntor (*Circuit Breaker*) funciona como el interruptor eléctr
 - **Estado abierto**: se bloquean todas las solicitudes y devuelve una respuesta de respaldo.  
 - **Estado semiabierto**: se permite un número limitado de solicitudes.  
 
-![]()
+<img width="769" height="514" alt="Captura de pantalla 2025-09-28 211443" src="https://github.com/user-attachments/assets/82435739-191d-40d6-8630-c314b1b6a747" />
+
 
 Mientras todo va bien está en cerrado. Si ve muchos errores o fallos pasa a abierto. Después de un tiempo, si mejora, reabre a semiabierto y de ahí evalúa: si hay fallos vuelve a abierto; si no, pasa a cerrado.  
 
@@ -111,7 +112,8 @@ Sirve para gestionar fallos temporales. Muchas veces un error no significa que e
 2. Espera un tiempo  
 3. Reintenta varias veces  
 
-![alt](url)
+<img width="970" height="421" alt="Captura de pantalla 2025-09-28 213336" src="https://github.com/user-attachments/assets/b89cc6fc-71c8-4f09-881b-2aacb7c9b06e" />
+
 ---
 
 ### Bulkhead Pattern - Patrón de mamparo  
@@ -126,7 +128,7 @@ Eso evita que se hunda completo.
 - Cada servicio o grupo de servicios usa sus propios recursos aislados.  
 - Si un servicio se sobrecarga o falla, solo afecta a su compartimento, no a toda la aplicación.  
 
-![alt](url)
+<img width="830" height="306" alt="Captura de pantalla 2025-09-28 213432" src="https://github.com/user-attachments/assets/5d47b1c1-a001-477f-926b-7efd22f1af43" />
 
 **Aislamiento de recursos:**  
 - Cada cliente tiene un canal independiente hacia su propia instancia de servicio.  
@@ -143,9 +145,9 @@ Eso evita que se hunda completo.
 ### Timeouts/Time Limits - Tiempos de espera/Límites de tiempo  
 Evitan que las aplicaciones se cuelguen indefinidamente. Establecen un tiempo de espera, es decir, la duración máxima que tendrá un servicio para recibir una respuesta antes de considerarlo una falla.  
 
-Esto ayuda a mitigar el impacto de la latencia y la congestión de red.  
-
-![alt](url)
+Esto ayuda a mitigar el impacto de la latencia y la congestión de red. 
+ 
+<img width="863" height="409" alt="Captura de pantalla 2025-09-28 213508" src="https://github.com/user-attachments/assets/0c1fd661-217b-4754-ab0d-00cf30150af4" />
 
 ---
 
